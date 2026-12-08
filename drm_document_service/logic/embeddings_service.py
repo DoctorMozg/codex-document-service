@@ -59,7 +59,8 @@ class EmbeddingsService:
                 model=self.config.openai_embedding_model,
                 input=text,
             )
-            result = TypeAdapter(Embeddings).validate_python(response.data[0].embedding)
+            adapter: TypeAdapter[Embeddings] = TypeAdapter(Embeddings)
+            result = adapter.validate_python(response.data[0].embedding)
             logger.debug(
                 "Successfully generated embedding (dimension: %d)",
                 len(result),

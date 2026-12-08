@@ -1,12 +1,15 @@
 # Document LLM/RAG Service
 
-> A FastAPI-powered RAG service that answers natural-language questions from your PDF collection — with source citations, guardrails, and a multi-agent pipeline built on Pydantic-AI.
+<p align="center">
+  <a href="https://github.com/DoctorMozg/codex-document-service/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/DoctorMozg/codex-document-service/ci.yml?branch=main&amp;label=CI&amp;logo=github&amp;style=flat" alt="CI" /></a>
+  <a href="https://github.com/DoctorMozg/codex-document-service/releases"><img src="https://img.shields.io/github/v/release/DoctorMozg/codex-document-service?sort=semver&amp;logo=github&amp;label=release&amp;style=flat" alt="GitHub release" /></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.13%2B-1D5EAA?style=flat&amp;logo=python" alt="Python: 3.13+" /></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/FastAPI-126B67?style=flat&amp;logo=fastapi" alt="FastAPI" /></a>
+  <a href="#key-design-choices"><img src="https://img.shields.io/badge/PDF%20answers-cited-6445A3?style=flat" alt="PDF answers: cited" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-1D5EAA?style=flat" alt="License: Apache-2.0" /></a>
+</p>
 
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/downloads/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688.svg)](https://fastapi.tiangolo.com/)
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-yellow.svg)](LICENSE)
-[![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
-[![CI](https://github.com/doctormozg/codex-document-service/actions/workflows/ci.yml/badge.svg)](https://github.com/doctormozg/codex-document-service/actions/workflows/ci.yml)
+> A FastAPI-powered RAG service that answers natural-language questions from your PDF collection — with source citations, guardrails, and a multi-agent pipeline built on Pydantic-AI.
 
 ## Overview
 

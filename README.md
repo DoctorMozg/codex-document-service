@@ -6,7 +6,7 @@
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.13%2B-1D5EAA?style=flat&amp;logo=python" alt="Python: 3.13+" /></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/FastAPI-126B67?style=flat&amp;logo=fastapi" alt="FastAPI" /></a>
   <a href="#key-design-choices"><img src="https://img.shields.io/badge/PDF%20answers-cited-6445A3?style=flat" alt="PDF answers: cited" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-1D5EAA?style=flat" alt="License: Apache-2.0" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1D5EAA?style=flat" alt="License: MIT" /></a>
 </p>
 
 > A FastAPI-powered RAG service that answers natural-language questions from your PDF collection — with source citations, guardrails, and a multi-agent pipeline built on Pydantic-AI.
